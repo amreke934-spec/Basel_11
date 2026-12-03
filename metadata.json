@@ -1,0 +1,6 @@
+{
+  "name": "Test Forge",
+  "description": "Flutter Dark Mode Test Forge application with live interactive preview and APK-ready pubspec.yaml and lib/main.dart code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
